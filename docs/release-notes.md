@@ -1,5 +1,11 @@
 # Release notes
 
+## v5.1.2
+
+Picks up [metablock](https://pypi.org/project/metablock/) 3.0.0. The metablock API no longer returns the `service_id` of a block, and the 2.x client cannot read a block without it, so `metablock ship` would fail. The pin is now `~=3.0.0`, accepting any `3.0.x`, and the inputs of the action are unchanged.
+
+[Full changelog](https://github.com/quantmind/metablock-web/compare/v5.1.1...v5.1.2)
+
 ## v5.1.1
 
 Picks up [metablock](https://pypi.org/project/metablock/) 2.0.1, so shipping no longer times out after 10 seconds. The pin is now `~=2.0.1`, accepting any `2.0.x`.
